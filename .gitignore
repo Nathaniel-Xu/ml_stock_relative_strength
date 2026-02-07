@@ -1,0 +1,12 @@
+# Data and Models (Too large/confidential)
+data/
+models/
+
+# Bytecode
+__pycache__/
+
+# Logs
+*.log
+
+# System
+.DS_Store
